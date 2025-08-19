@@ -1,0 +1,264 @@
+﻿<%@ page language="C#" autoeventwireup="true" inherits="stud_notice, App_Web_c2t1obvi" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+   
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<meta name="description" content="ISSAC - Albert Institute Of science" />
+<meta name="keywords" content="best institute in bbsr, best science institute in bbsr"/>
+
+
+
+<title>ISAAC - Albert Institute of Science</title>
+
+
+<link href="images/favicon.png" rel="shortcut icon" type="image/png">
+<link href="images/apple-touch-icon.png" rel="apple-touch-icon">
+<link href="images/apple-touch-icon-72x72.png" rel="apple-touch-icon" sizes="72x72">
+<link href="images/apple-touch-icon-114x114.png" rel="apple-touch-icon" sizes="114x114">
+<link href="images/apple-touch-icon-144x144.png" rel="apple-touch-icon" sizes="144x144">
+
+<link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
+<link href="css/jquery-ui.min.css" rel="stylesheet" type="text/css">
+<link href="css/animate.css" rel="stylesheet" type="text/css">
+<link href="css/css-plugin-collections.css" rel="stylesheet"/>
+
+  <link href="css/menuzord-skins/menuzord-rounded-boxed.css" rel="stylesheet"/> 
+<link href="css/style-main.css" rel="stylesheet" type="text/css">
+
+<link href="css/preloader.css" rel="stylesheet" type="text/css">
+
+<link href="css/custom-bootstrap-margin-padding.css" rel="stylesheet" type="text/css">
+
+<link href="css/responsive.css" rel="stylesheet" type="text/css">
+
+<link  href="js/revolution-slider/css/settings.css" rel="stylesheet" type="text/css"/>
+<link  href="js/revolution-slider/css/layers.css" rel="stylesheet" type="text/css"/>
+<link  href="js/revolution-slider/css/navigation.css" rel="stylesheet" type="text/css"/>
+
+<link href="css/colors/theme-skin-color-set-1.css" rel="stylesheet" type="text/css">
+
+<script src="js/jquery-2.2.4.min.js"></script>
+<script src="js/jquery-ui.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<script src="js/jquery-plugin-collection.js"></script>
+<style>
+@media (min-width: 1200px){
+.cont{width: 1260px;}
+}
+
+.textt{
+	color:#E41937;
+}
+.textt:hover{
+	color:white;
+	transition:0.7s;
+}
+.imgi:hover {
+-webkit-transform:scale(1.1);
+transform:scale(1.1);
+}
+.imgi {
+-webkit-transition: all 0.7s ease;
+transition: all 0.7s ease;
+}
+</style>
+</head>
+<body>
+    <form id="form1" runat="server" style="margin-bottom:0px;">
+    <div id="wrapper" class="clearfix">
+
+
+  <!-- Start main-content -->
+  <div class="main-content">
+   <header id="header" class="header">
+    <div class="header-top bg-theme-color-2 sm-text-center">
+    <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="widget no-border m-0">
+              <ul class="list-inline">
+                <li class="m-0 pl-10 pr-10"> <i class="fa fa-phone text-white"></i> <a class="text-white" href="#">+91-674-2747434</a></li>
+                <li class="text-white m-0 pl-10 pr-10"> <i class="fa fa-clock-o text-white"></i> Mon-sat :- 9:00 AM - 8:00 PM </li>
+                <li class="m-0 pl-10 pr-10"> <i class="fa fa-envelope-o text-white"></i> <a class="text-white" href="#">isaac2008albert@gmail.com</a> </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="widget no-border m-0">
+              <ul class="list-inline text-right sm-text-center">
+                <li>
+                  <a href="admin/a_login.aspx" class="textt">Admin Login</a>
+                </li>
+               
+                <li>
+                  <a href="editnt_notice.aspx" class="text-white">Notice Board</a>
+                </li>
+				<li class="text-white">|</li>
+                <li>
+                  <a href="stud_login.aspx" class="text-white">Login</a>
+                </li>
+                
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+	 <div class="header-nav">
+      <div class="header-nav-wrapper bg-white">
+        <div class="container">
+         
+           <a class="menuzord-brand pull-left flip" href="Index.aspx">
+              <img src="images/logo-wide2.png" alt="" style="margin-bottom:5px;">
+            </a>
+			<!---<span class="menuzord-brand pull-right flip hidden-xs">
+              <img src="images/logo-wide.png" alt="">sssssssssssssssssssssssssss
+            </span>-->
+        </div>
+      </div>
+    </div>
+    <div class="header-nav navbar-scrolltofixed" style="background-color: #e4e4e4 !important;border-bottom: 7px solid #e41937;">
+      
+        <div class="container cont">
+          <nav id="menuzord-right" class="menuzord default" style="background-color: #e4e4e4 !important;">
+           
+             <ul class="menuzord-menu">
+             
+             
+			  <li class="active"><a href="stud_notice.aspx">Notice</a></li>
+               <li><a href="#">Attendance</a></li>
+                 <li><a href="result.aspx">Result</a></li>
+                 <li><a href="Index.aspx">Logout</a></li>
+			  <%--<li><a href="#">Video</a>
+				  <ul class="dropdown">
+					<li><a href="upload_videos.aspx">Upload Videos</a></li>
+					<li><a href="video_edit.aspx">Edit/Delete Videos</a></li>
+				</ul>
+			  </li>--%>
+			
+            </ul>
+          </nav>
+        </div>
+     
+    </div>
+  </header>
+    <!-- Section: home -->
+    <section id="home" class="divider bg-lighter">
+      <div class="display-table">
+        <div class="display-table-cell">
+          <div class="container">
+            <div class="row" style="margin-top:-31px;">
+              <div class="col-md-6 col-md-push-3">
+                
+                <div class="widget bg-lightest border-1px p-30">
+                    <h5 class="widget-title line-bottom">Notice Board</h5>
+                    
+                     <marquee direction='up' scrollamount='3' behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();"><div id="noticespp" runat="server" style="height: 250px;">
+                            
+                     </div></marquee>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> 
+  </div>  
+
+ <footer id="footer" class="footer bg-black-222" data-bg-img="images/footer-bg.png">
+    <div class="container pt-70 pb-40">
+      <div class="row">
+        <div class="col-sm-6 col-md-3">
+          <div class="widget dark">
+            <!--<img class="mt-10 mb-15" alt="" src="images/logo-wide-white.png">-->
+			 <h5 class="widget-title line-bottom">About Us</h5>
+            <p class="font-16 mb-10" style="color:papayawhip">
+				This institute is first of its kind in Odisha which is Indigenously fabricated with an aim to create World Class Doctors and World Class Engineers with a serving mentality.
+				This institute is primarily meant for those students who are fixed in their decision to make a career in Medical and Engineering.
+			</p>
+            <a href="new-about-isaac.aspx"><button class="btn btn-flat btn-dark btn-theme-colored mt-5" type="submit" style="background-color:#41bf00;border:1px solid #41bf00;">Read More</button></a>
+            
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="widget dark">
+               
+				<h5 class="widget-title line-bottom">Fee Structure</h5>
+                   <ul style="list-style-type:none">
+                  <li><p style="color:papayawhip">First Installment :</p></li>
+				  <li><p style="color:papayawhip">50% of the total fee should be paid within 1st week of the joining of class.</p></li>
+				  <li><p style="color:papayawhip">Second Installment :</p></li>
+				  <li><p style="color:papayawhip">50% of the rest fee should be paid within 2 months of 1st payment.</p></li></ul>
+               
+              </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="widget dark">
+            <h5 class="widget-title line-bottom">Useful Links</h5>
+            <ul class="list angle-double-right list-border">
+              <li><a href="new-about-isaac.aspx" style="color:papayawhip">About ISAAC</a></li>
+			  <li><a href="Direct.aspx" style="color:papayawhip">Director Desk</a></li>
+			  <li><a href="Add-Admission.aspx" style="color:papayawhip">Admission</a></li>
+              <li><a href="#" style="color:papayawhip">Test Series</a></li>
+			  <li><a href="#" style="color:papayawhip">Topper's view</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-3">
+          <div class="widget dark">
+            <h5 class="widget-title line-bottom">Quick Contact</h5>
+            <ul class="list-border">
+              <li><a href="#" style="color:papayawhip">+91 9938-52-1053</a></li>
+              <li><a href="#" style="color:papayawhip">isaac2008albert@gmail.com</a></li>
+              <li><a href="#" class="lineheight-20" style="color:papayawhip">61, District Center, Chandrasekherpur, Odisha, India</a></li>
+            </ul>
+			<ul class="styled-icons icon-dark mt-20">
+              <li class="wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay=".1s" data-wow-offset="10"><a href="https://www.facebook.com/Isaac-Albert-678073739052742/"  target="_blank" data-bg-color="#3B5998"><i class="fa fa-facebook"></i></a></li>
+              <li class="wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay=".2s" data-wow-offset="10"><a href="https://twitter.com/Isaacalbert13" target="_blank" data-bg-color="#02B0E8"><i class="fa fa-twitter"></i></a></li>
+              <!--<li class="wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay=".3s" data-wow-offset="10"><a href="#" data-bg-color="#05A7E3"><i class="fa fa-skype"></i></a></li>-->
+              <li class="wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay=".4s" data-wow-offset="10"><a href="https://plus.google.com/u/1/101084093053486669772" target="_blank" data-bg-color="#A11312"><i class="fa fa-google-plus"></i></a></li>
+              <li class="wow fadeInLeft" data-wow-duration="1.5s" data-wow-delay=".5s" data-wow-offset="10"><a href="https://www.youtube.com/watch?v=tlXgvPZsoXk" target="_blank" data-bg-color="#C22E2A"><i class="fa fa-youtube"></i></a></li>
+            </ul>
+          
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom bg-black-333">
+      <div class="container pt-20 pb-20">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="font-11  m-0" style="color:white;">Copyright &copy;2017 ISAAC. All Rights Reserved.<br /> Created and Devloped By <a href="http://www.infoerasoftware.com/" target="_blank" style="color:yellow">Info Era Software Services Pvt. Ltd.</a></p>
+          </div>
+          <div class="col-md-6 text-right">
+            <div class="widget no-border m-0">
+              <ul class="list-inline sm-text-center mt-5 font-12">
+                <li>
+                  <a href="Faq.aspx" style="color:white;">FAQ</a>
+                </li>
+                <li>|</li>
+                <li>
+                  <a href="editnt_notice.aspx" style="color:white;">Notice Board</a>
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a class="scrollToTop" href="#"><i class="fa fa-angle-up"></i></a>
+</div>
+
+<script src="js/custom.js"></script>
+
+    </form>
+</body>
+</html>
